@@ -1,0 +1,11 @@
+# Ignore sensitive config
+config.php
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.log
+
+# Composer/vendor (if added later)
+vendor/
+composer.lock
